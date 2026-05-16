@@ -1,0 +1,15 @@
+import wollok.game.*
+import juego.*
+import tito.*
+import objetos.*
+import texto.*
+
+program WollokRun {
+	juegoWollokRun.configurarSonido()
+	game.width(20)
+	game.height(10)
+	game.cellSize(50)
+	game.boardGround("fondo2.gif")
+	juegoWollokRun.configurar()
+	game.start()
+}

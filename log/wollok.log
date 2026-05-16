@@ -1,0 +1,31 @@
+{"level":"info","message":"⌛ Building environment","timeElapsed":132,"timestamp":"2025-11-24T23:32:47.246Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":120,"timestamp":"2025-11-24T23:32:47.685Z"}
+{"level":"info","message":"⌛ Validating src/tito.wlk","timeElapsed":104,"timestamp":"2025-11-24T23:32:48.264Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":107,"timestamp":"2025-11-24T23:32:49.402Z"}
+{"level":"info","message":"🚀 Program executed \u001b[3m\u001b[34msrc.WollokRun.WollokRun\u001b[39m\u001b[23m on \u001b[3m\u001b[34mc:\\Users\\tuteb\\Desktop\\FACULTAD\\2025\\2DO CUATRI\\PROG. CON OBJETOS I\\ProyectosWollok\\TPGameIntegrador-gordos-compu\u001b[39m\u001b[23m","ok":true,"timeElapsed":252,"timestamp":"2025-11-24T23:32:51.203Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":132,"timestamp":"2025-11-24T23:41:41.011Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":151,"timestamp":"2025-11-24T23:41:41.163Z"}
+{"exitCode":"SIGHUP","level":"info","message":"👾 Game executed src.WollokRun.WollokRun on c:\\Users\\tuteb\\Desktop\\FACULTAD\\2025\\2DO CUATRI\\PROG. CON OBJETOS I\\ProyectosWollok\\TPGameIntegrador-gordos-compu","timeElapsed":1417356,"timestamp":"2025-11-24T23:56:28.307Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":172,"timestamp":"2025-11-25T00:40:57.258Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":105,"timestamp":"2025-11-25T00:40:57.479Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":107,"timestamp":"2025-11-25T00:40:57.773Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":123,"timestamp":"2025-11-25T00:40:57.897Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":109,"timestamp":"2025-11-25T00:40:58.006Z"}
+{"level":"info","message":"⌛ Validating src/texto.wlk","timeElapsed":107,"timestamp":"2025-11-25T00:40:58.225Z"}
+{"level":"info","message":"⌛ Validating src/objetos.wlk","timeElapsed":102,"timestamp":"2025-11-25T00:40:58.327Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":210,"timestamp":"2025-11-26T02:03:47.270Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":149,"timestamp":"2025-11-26T02:03:54.366Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":193,"timestamp":"2025-11-26T02:03:55.221Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":110,"timestamp":"2025-11-26T02:03:55.331Z"}
+{"level":"info","message":"⌛ Validating src/objetos.wlk","timeElapsed":111,"timestamp":"2025-11-26T02:03:55.450Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":125,"timestamp":"2025-11-26T02:04:10.952Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":120,"timestamp":"2025-11-26T02:04:11.073Z"}
+{"level":"info","message":"🚀 Program executed \u001b[3m\u001b[34msrc.WollokRun.WollokRun\u001b[39m\u001b[23m on \u001b[3m\u001b[34mc:\\Users\\tuteb\\Desktop\\FACULTAD\\2025\\2DO CUATRI\\PROG. CON OBJETOS I\\ProyectosWollok\\TPGameIntegrador-gordos-compu\u001b[39m\u001b[23m","ok":true,"timeElapsed":245,"timestamp":"2025-11-26T02:04:14.074Z"}
+{"exitCode":"SIGHUP","level":"info","message":"👾 Game executed src.WollokRun.WollokRun on c:\\Users\\tuteb\\Desktop\\FACULTAD\\2025\\2DO CUATRI\\PROG. CON OBJETOS I\\ProyectosWollok\\TPGameIntegrador-gordos-compu","timeElapsed":26255,"timestamp":"2025-11-26T02:04:40.083Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":242,"timestamp":"2025-11-26T02:07:34.313Z"}
+{"level":"error","message":"✘ Failed to rebuild document Missing workspace folder!","stack":"Error: Missing workspace folder!\n    at JF (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:7332)\n    at F3.invoke (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:157334)\n    at o.fire (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:158104)\n    at c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:37:57488\n    at Zr (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:8:1561)\n    at qt (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:7:6224)\n    at ot (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:7:6378)\n    at Immediate._onImmediate (c:\\Users\\tuteb\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:7:6142)\n    at process.processImmediate (node:internal/timers:485:21)","timestamp":"2025-11-26T02:07:34.322Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":130,"timestamp":"2025-11-26T02:07:34.455Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":257,"timestamp":"2025-11-26T02:07:34.835Z"}
+{"level":"info","message":"⌛ Validating src/WollokRun.wpgm","timeElapsed":109,"timestamp":"2025-11-26T02:07:41.396Z"}
+{"level":"info","message":"⌛ Validating src/tito.wlk","timeElapsed":132,"timestamp":"2025-11-26T02:07:41.690Z"}
+{"level":"info","message":"⌛ Validating src/juego.wlk","timeElapsed":103,"timestamp":"2025-11-26T02:07:41.974Z"}
